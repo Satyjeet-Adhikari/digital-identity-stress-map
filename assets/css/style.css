@@ -1,0 +1,331 @@
+* {
+  box-sizing: border-box;
+}
+
+/* ===== GLOBAL LOOK ===== */
+body {
+  background: #f1f5f9; /* soft blue-grey canvas */
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  color: #0f172a;
+}
+
+/* Card-style layout */
+section {
+  background: #ffffff;
+  margin: 28px auto;
+  padding: 36px 40px;
+  max-width: 1200px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+}
+/* ===== TYPOGRAPHY ===== */
+h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #020617;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #020617;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #1e293b;
+}
+
+p, li {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #475569;
+}
+/* ===== HERO EMPHASIS ===== */
+.hero {
+  background: linear-gradient(
+    to right,
+    #eff6ff,
+    #ffffff
+  );
+  border-left: 8px solid #2563eb;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  max-width: 780px;
+  font-size: 16.5px;
+}
+/* ===== TOP NAV REFINEMENT ===== */
+.topbar,
+.dashboard-nav {
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.topbar a,
+.dashboard-nav a {
+  font-weight: 600;
+  color: #1e40af;
+}
+/* ===== DATA EMPHASIS ===== */
+
+/* Stress formula */
+pre {
+  background: #eff6ff;
+  border-left: 6px solid #2563eb;
+  padding: 20px;
+  border-radius: 10px;
+  color: #1e40af;
+  font-size: 15px;
+}
+
+/* Map = hero element */
+#map {
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+/* Charts */
+.chart-box {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+/* ===== TRAFFIC TABLE POLISH ===== */
+.traffic-table {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05);
+}
+
+.traffic-table th {
+  background: #e0ecff;
+  font-weight: 600;
+}
+/* ===== INSIGHTS EMPHASIS ===== */
+.insights {
+  background: linear-gradient(
+    to right,
+    #f1f5f9,
+    #ffffff
+  );
+  border-left: 6px solid #2563eb;
+}
+
+.insights li {
+  font-size: 15.5px;
+}
+
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+/* CONTROLS */
+.controls {
+  background: #f1f5f9;
+  border-radius: 6px;
+}
+
+.controls label {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.controls select {
+  padding: 6px;
+  margin-right: 10px;
+}
+
+.controls button {
+  padding: 6px 14px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 4px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #1e40af;
+}
+
+/* MAP (CRITICAL) */
+#map {
+  width: 100%;
+  height: 600px;
+}
+
+/* CHARTS */
+.chart-box {
+  max-width: 520px;
+  margin-bottom: 25px;
+}
+/* HERO TOP BAR */
+.topbar {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 30px;
+  z-index: 1000;
+}
+
+.topbar a {
+  margin-right: 18px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.topbar a:hover {
+  text-decoration: underline;
+}
+
+/* DASHBOARD CTA BUTTON */
+.dashboard-btn {
+  float: right;
+  background: #2563eb;
+  color: white !important;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.dashboard-btn:hover {
+  background: #1e40af;
+  text-decoration: none;
+}
+/* AADHAAR CENTRE TRAFFIC TABLE */
+.traffic-table {
+  border-collapse: collapse;
+  margin-top: 15px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.traffic-table th {
+  background: #eff6ff;
+  text-align: left;
+  font-size: 14px;
+}
+
+.traffic-table td,
+.traffic-table th {
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+/* BLUE-ONLY TRAFFIC LEVELS */
+.traffic-table .high td {
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.traffic-table .medium td {
+  color: #2563eb;
+}
+
+.traffic-table .low td {
+  color: #93c5fd;
+  font-weight: 600;
+}
+/* KEY INSIGHTS SECTION */
+.insights {
+  background: #f3f4f6;
+}
+
+.insights ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.insights li {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+/* DASHBOARD TOP NAV */
+.dashboard-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 30px;
+}
+
+.dashboard-nav a {
+  margin-right: 18px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.dashboard-nav a:hover {
+  text-decoration: underline;
+}
+
+.dashboard-nav .home-link {
+  float: right;
+  font-weight: 600;
+}
+/* HERO BRANDING SIZE FIX */
+.hero-symbols img {
+  height: 84px;
+  margin-left: 24px;
+}
+/* FINAL UX TWEAKS */
+.topbar a,
+.dashboard-nav a {
+  cursor: pointer;
+}
+
+.controls button.active {
+  background: #1e40af;
+}
+/* TEAM IDENTITY */
+.team-box {
+  background: #eff6ff;
+  border-left: 5px solid #2563eb;
+  padding: 16px 20px;
+  border-radius: 8px;
+  max-width: 520px;
+  margin-top: 20px;
+}
+
+.team-box h3 {
+  margin: 0 0 6px 0;
+  color: #1e40af;
+}
+
+.team-box h4 {
+  margin: 12px 0 6px;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.team-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.team-box li {
+  font-size: 14px;
+  color: #334155;
+}
